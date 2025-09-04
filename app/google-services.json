@@ -1,0 +1,142 @@
+{
+  "project_info": {
+    "project_number": "453412735325",
+    "project_id": "webview-a0338",
+    "storage_bucket": "webview-a0338.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:453412735325:android:be332a9cff2dc9210dc0b4",
+        "android_client_info": {
+          "package_name": "com.androplaza.rewards"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "453412735325-73tnmhi4af1ki0vpesqqbkqnpi6ricj7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.androplaza.rewards",
+            "certificate_hash": "5ee789a737658f98b5c2c1d7fd5feacbe3b9b53f"
+          }
+        },
+        {
+          "client_id": "453412735325-unrdqt0utuj9ianofh5ka1g0dqn9ep77.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHdwXvMqmbqP-L35Ded9PHDjO2uMfFnWM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "453412735325-unrdqt0utuj9ianofh5ka1g0dqn9ep77.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:453412735325:android:44b8b638e9301eec0dc0b4",
+        "android_client_info": {
+          "package_name": "com.app.webdroidxz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "453412735325-unrdqt0utuj9ianofh5ka1g0dqn9ep77.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHdwXvMqmbqP-L35Ded9PHDjO2uMfFnWM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "453412735325-unrdqt0utuj9ianofh5ka1g0dqn9ep77.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:453412735325:android:7ce7d7ff0a87e2220dc0b4",
+        "android_client_info": {
+          "package_name": "com.freshvege.store"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "453412735325-unrdqt0utuj9ianofh5ka1g0dqn9ep77.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHdwXvMqmbqP-L35Ded9PHDjO2uMfFnWM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "453412735325-unrdqt0utuj9ianofh5ka1g0dqn9ep77.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:453412735325:android:e0773a7c824551130dc0b4",
+        "android_client_info": {
+          "package_name": "com.naliya.whocaller"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "453412735325-23pcf25j4imsua7j1aiqdesqvcsslgok.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.naliya.whocaller",
+            "certificate_hash": "5ee789a737658f98b5c2c1d7fd5feacbe3b9b53f"
+          }
+        },
+        {
+          "client_id": "453412735325-unrdqt0utuj9ianofh5ka1g0dqn9ep77.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHdwXvMqmbqP-L35Ded9PHDjO2uMfFnWM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "453412735325-unrdqt0utuj9ianofh5ka1g0dqn9ep77.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

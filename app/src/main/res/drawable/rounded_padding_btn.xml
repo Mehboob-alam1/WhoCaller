@@ -1,0 +1,14 @@
+<!--
+  ~ Company : AndroPlaza
+  ~ Detailed : Software Development Company in Sri Lanka
+  ~ Developer : Buddhika
+  ~ Contact : mallikadias16@gmail.com
+  ~ Whatsapp : +94764269207
+  -->
+
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <stroke android:color="@color/white"
+        android:width="1dp"/>
+
+</shape>

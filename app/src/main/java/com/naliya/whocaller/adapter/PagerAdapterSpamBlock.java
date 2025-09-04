@@ -1,0 +1,40 @@
+/*
+ * Company : AndroPlaza
+ * Detailed : Software Development Company in Sri Lanka
+ * Developer : Buddhika
+ * Contact : mallikadias16@gmail.com
+ * Whatsapp : +94764269207
+ */
+
+package com.naliya.whocaller.adapter;
+
+import androidx.annotation.NonNull;
+import androidx.fragment.app.Fragment;
+import androidx.viewpager2.adapter.FragmentStateAdapter;
+
+import com.naliya.whocaller.tabsFragments.BlockTabFragment;
+import com.naliya.whocaller.tabsFragments.SpamTabFragment;
+
+public class PagerAdapterSpamBlock extends FragmentStateAdapter {
+    public PagerAdapterSpamBlock(@NonNull Fragment fragment) {
+        super(fragment);
+    }
+
+    @NonNull
+    @Override
+    public Fragment createFragment(int position) {
+        switch (position) {
+            case 0:
+                return new SpamTabFragment();
+            case 1:
+                return new BlockTabFragment();
+            default:
+                return new SpamTabFragment();
+        }
+    }
+
+    @Override
+    public int getItemCount() {
+        return 2;
+    }
+}
